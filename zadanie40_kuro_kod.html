@@ -1,0 +1,47 @@
+<html>
+  <body>
+    <textarea cols="90" rows="24">
+      <!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Kurowska Z40_JS</title>
+</head>
+<body>
+
+<script>
+
+function f_kuro(x_kuro) {
+
+    if (x_kuro >= 2) {
+        return 9;
+    }
+    else if (x_kuro >= -2 && x_kuro < 0) {
+        return Math.pow(x_kuro + 1, 2);
+    }
+    else if (x_kuro >= 0 && x_kuro < 2) {
+        return Math.pow(x_kuro, 3) + 1;
+    }
+    else {
+        return 1;
+    }
+
+}
+
+var x_kuro = parseFloat(prompt("Podaj x:"));
+
+var wynik_kuro = f_kuro(x_kuro);
+
+document.write("<h2>Wynik:</h2>");
+document.write("x = " + x_kuro + "<br>");
+document.write("f(x) = " + wynik_kuro.toFixed(2));
+
+</script>
+
+</body>
+</html>
+
+<!-- Kurowska Z40_JS -->
+    </textarea>
+  </body>
+</html>
