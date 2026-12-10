@@ -1,0 +1,40 @@
+<html>
+  <body>
+    <textarea cols="90" rows="24">
+      <!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Kurowska Z39_JS</title>
+</head>
+<body>
+
+<h3 style="color:green;">MENU:</h3>
+<h3 style="color:red;">1 - CZERWONY</h3>
+<h3 style="color:blue;">2 - NIEBIESKI</h3>
+
+<input type="button" value="Oblicz" onclick="fun_kuro()">
+
+<script>
+function fun_kuro() {
+    var x_kuro = prompt("Podaj kolor", "");
+
+    if (x_kuro == 1 || x_kuro.toLowerCase() == "czerwony") {
+        document.write('<h1 style="color:red;">wczytałeś kolor czerwony</h1><br />');
+    }
+    else if (x_kuro == 2 || x_kuro.toLowerCase() == "niebieski") {
+        document.write('<h6 style="color:blue;">wczytałeś kolor niebieski</h6><br />');
+    }
+    else {
+        document.write("Niepoprawny kolor!");
+    }
+}
+</script>
+
+</body>
+</html>
+
+<!-- Kurowska Z39_JS -->
+    </textarea>
+  </body>
+</html>
